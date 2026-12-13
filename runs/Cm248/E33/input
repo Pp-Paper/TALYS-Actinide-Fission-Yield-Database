@@ -1,0 +1,7 @@
+projectile n
+element Cm
+mass 248
+energy 33
+massdis y
+fymodel 1
+ffevaporation y

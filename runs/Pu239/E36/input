@@ -1,0 +1,7 @@
+projectile n
+element Pu
+mass 239
+energy 36
+massdis y
+fymodel 1
+ffevaporation y

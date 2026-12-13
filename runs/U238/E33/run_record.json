@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "act_20261212_U238_talys_E33",
+  "corpus": "talys",
+  "system": "U239",
+  "reaction": "U238(n,f)",
+  "energy": {
+    "e_inc_mev": 33,
+    "e_star_mev": 37.668306686192466,
+    "definition": "S_n + E_lab * lab_to_cm + E_target. Coefficients in targets.csv."
+  },
+  "execution": {
+    "available": true,
+    "status": "output_available",
+    "origin": "act_20261212",
+    "raw_directory": "U238.zip/E33/"
+  },
+  "model": {
+    "version": "2.2",
+    "variant": "TALYS_2_2_Brosa_fymodel1",
+    "executable_sha256": "12e282cea9cab5ad21c88ba2262a4d2427b5cbca508def46f5352b1e2a5afab6",
+    "physics_parameters": "fymodel=1 (Brosa), ffevaporation=y",
+    "physics_modified": false,
+    "build_difference": "Deterministic Brosa distribution. See the per-run input card."
+  },
+  "statistics": {
+    "actual_completed_fission_pairs": null,
+    "nominal_fission_pairs": null,
+    "gefran_per_parent_bin": null,
+    "counter_scope": "deterministic_weighted_distribution_no_MC_event_count",
+    "million_pair_requirement_met": null
+  },
+  "random_seeds": {
+    "file": "seeds.csv",
+    "count": 0,
+    "fixed_seed": null
+  },
+  "upstream_gef": null,
+  "files": {
+    "tables": {
+      "post_ind": "runs/U238/E33/yields.csv.gz",
+      "pre_ind": "runs/U238/E33/yields_pre.csv.gz",
+      "mass": "runs/U238/E33/mass.csv.gz",
+      "charge": "runs/U238/E33/charge.csv.gz",
+      "row_provenance": null
+    },
+    "seeds": "seeds.csv",
+    "inputs": "runs/U238/E33/input",
+    "raw_manifest": "audit/source_hashes.csv"
+  },
+  "quality": {
+    "production_qualified": false,
+    "native_yield_normalization_pass": false,
+    "training_approved": false,
+    "limitations": [
+      "deterministic_no_seed_or_event_count",
+      "no_uncertainty_estimate",
+      "mass_and_charge_from_isotopes",
+      "check_yield_sum",
+      "zero_yield_positive_xs"
+    ]
+  },
+  "native_record": {
+    "file": null,
+    "source_sha256": "8acc9c10d84e0e4486aae50529caad9e703ab2a4d0a2d0b6eb1f6a5b180cbe00"
+  }
+}

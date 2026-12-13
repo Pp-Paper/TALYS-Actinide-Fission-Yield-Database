@@ -1,0 +1,8 @@
+projectile n
+element Am
+mass 242
+ltarget 2
+energy 24
+massdis y
+fymodel 1
+ffevaporation y

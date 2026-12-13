@@ -1,0 +1,37 @@
+{
+  "model": "TALYS 2.2 Brosa",
+  "batch": "act_20261212",
+  "targets": 31,
+  "runs": 1240,
+  "grid_mev": [
+    1,
+    40
+  ],
+  "step_mev": 1,
+  "deterministic": true,
+  "training_approved": false,
+  "rows": {
+    "post_ind": 1247499,
+    "pre_ind": 1247499,
+    "mass": 306552,
+    "charge": 119872
+  },
+  "distinct_native_files_verified": 1247499,
+  "post_sum_min": 1.9897899460709418,
+  "post_sum_max": 1.999998874533405,
+  "pre_sum_min": 1.9999987778692396,
+  "pre_sum_max": 2.0000013959376006,
+  "max_post_deficit_run": "act_20261212_Es254_talys_E17",
+  "max_post_deficit": 0.01021005392905816,
+  "max_relative_deficit_pct": 0.510502696452908,
+  "sum_flag_runs": 1190,
+  "post_zero_xs_positive_runs": 1240,
+  "post_zero_xs_positive_rows": 125727,
+  "pre_zero_xs_positive_rows": 0,
+  "printed_parent_rows": 19358,
+  "fraction_rows": 6410,
+  "changed_z_printed_runs": 1113,
+  "max_abs_printed_fraction_residual": 4.82577554039576e-06,
+  "main_uncompressed_sha256": "1ba99306d6b522b3be41722938d7ef5f3d7799ffcac51fcbd2f95697b9ae3875",
+  "exe_sha256": "12e282cea9cab5ad21c88ba2262a4d2427b5cbca508def46f5352b1e2a5afab6"
+}
